@@ -1,2 +1,2 @@
 # ScholarScanAI
-ScholarScanAI is an AI-powered, serverless Retrieval-Augmented Generation (RAG) system designed to scan and synthesize insights from research papers (e.g., lattice QCD) using cloud-native infrastructure on AWS
+ScholarScanAI is a serverless, AI-powered Retrieval-Augmented Generation (RAG) system that runs on cloud-native AWS infrastructure. It scans research papers (e.g., lattice QCD) and pulls together what they say.
